@@ -1,0 +1,96 @@
+@font-face {
+  font-family: "NeueHaas";
+  src: url("../../public/NeueHaasDisplayFullSuite/NeueHaasDisplayBlack.ttf");
+  font-weight: 900;
+  font-style: normal;
+}
+@font-face {
+  font-family: "NeueHaas";
+  src: url("../../public/NeueHaasDisplayFullSuite/NeueHaasDisplayBlackItalic.ttf");
+  font-weight: 900;
+  font-style: italic;
+}
+@font-face {
+  font-family: "NeueHaas";
+  src: url("../../public/NeueHaasDisplayFullSuite/NeueHaasDisplayBold.ttf");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "NeueHaas";
+  src: url("../../public/NeueHaasDisplayFullSuite/NeueHaasDisplayBoldItalic.ttf");
+  font-weight: 700;
+  font-style: italic;
+}
+@font-face {
+  font-family: "NeueHaas";
+  src: url("../../public/NeueHaasDisplayFullSuite/NeueHaasDisplayMedium.ttf");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "NeueHaas";
+  src: url("../../public/NeueHaasDisplayFullSuite/NeueHaasDisplayMediumItalic.ttf");
+  font-weight: 600;
+  font-style: italic;
+}
+@font-face {
+  font-family: "NeueHaas";
+  src: url("../../public/NeueHaasDisplayFullSuite/NeueHaasDisplayRoman.ttf");
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: "NeueHaas";
+  src: url("../../public/NeueHaasDisplayFullSuite/NeueHaasDisplayRomanItalic.ttf");
+  font-weight: 500;
+  font-style: italic;
+}
+@font-face {
+  font-family: "NeueHaas";
+  src: url("../../public/NeueHaasDisplayFullSuite/NeueHaasDisplayLight.ttf");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "NeueHaas";
+  src: url("../../public/NeueHaasDisplayFullSuite/NeueHaasDisplayLightItalic.ttf");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "NeueHaas";
+  src: url("../../public/NeueHaasDisplayFullSuite/NeueHaasDisplayThin.ttf");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "NeueHaas";
+  src: url("../../public/NeueHaasDisplayFullSuite/NeueHaasDisplayThinItalic.ttf");
+  font-weight: 300;
+  font-style: italic;
+}
+@font-face {
+  font-family: "NeueHaas";
+  src: url("../../public/NeueHaasDisplayFullSuite/NeueHaasDisplayXThin.ttf");
+  font-weight: 200;
+  font-style: normal;
+}
+@font-face {
+  font-family: "NeueHaas";
+  src: url("../../public/NeueHaasDisplayFullSuite/NeueHaasDisplayXThinItalic.ttf");
+  font-weight: 200;
+  font-style: italic;
+}
+@font-face {
+  font-family: "NeueHaas";
+  src: url("../../public/NeueHaasDisplayFullSuite/NeueHaasDisplayXXThin.ttf");
+  font-weight: 100;
+  font-style: normal;
+}
+@font-face {
+  font-family: "NeueHaas";
+  src: url("../../public/NeueHaasDisplayFullSuite/NeueHaasDisplayXXThinItalic.ttf");
+  font-weight: 100;
+  font-style: italic;
+}

@@ -1,0 +1,26 @@
+@import "mapbox-gl/dist/mapbox-gl.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  padding: 8px;
+  @apply font-fraktion;
+}
+
+/* Draft-js */
+.public-DraftStyleDefault-block {
+  margin-bottom: 1em;
+}
+
+.html-p a {
+  color: #67a4d8;
+  text-decoration: underline;
+}
+
+.html-p ul,
+.html-p ol {
+  list-style: revert;
+  margin-left: 1rem;
+}
